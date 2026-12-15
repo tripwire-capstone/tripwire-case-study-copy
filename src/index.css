@@ -359,21 +359,6 @@ html:root {
 	-webkit-backdrop-filter: blur(8px);
 }
 
-/* The write-up's card. */
-html:has(section-list-toc) main {
-	margin: 1.5rem 0.75rem;
-	border: 1px solid var(--sl-color-hairline-light);
-	border-radius: 1rem;
-	background-color: var(--sl-color-black);
-	box-shadow: 0 1.5rem 4rem -1.5rem rgb(0 0 0 / 0.45);
-}
-
-@media (min-width: 50rem) {
-	html:has(section-list-toc) main {
-		margin-inline: 0;
-	}
-}
-
 /* The team page's column is wider than the write-up's, so four big cards fit in one row. */
 html:has(.team-grid) {
 	--sl-content-width: 64rem;
