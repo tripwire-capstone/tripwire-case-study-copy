@@ -9,6 +9,8 @@ import { caseStudyFigures } from './src/plugins/figures.mjs';
 export default defineConfig({
 	// The address the site is served from. Change this if the org or repo is renamed.
 	site: 'https://tripwire-capstone.github.io',
+	// This repo's site is served under the repo name, not from the root.
+	base: '/tripwire-case-study-copy',
 	// Figures (::figure) and cards (:::tradeoff, :::limitation, :::keynumbers): see src/plugins/figures.mjs.
 	markdown: { processor: satteri({ mdastPlugins: [caseStudyFigures()] }) },
 	integrations: [
